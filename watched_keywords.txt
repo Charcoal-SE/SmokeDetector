@@ -84406,3 +84406,4 @@
 1795942426	VLAZ	garuda[\W_]*+technologies(?!\.co\.in(?<=garudatechnologies\.co\.in))
 1795942434	VLAZ	garudatechnologies\.co\.in
 1795974373	VLAZ	versapdf\.com
+1795975296	VLAZ	uuidgeneratorfree\.com
