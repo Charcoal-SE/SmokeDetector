@@ -84402,3 +84402,4 @@
 1795895874	Dan Getz	jobsarab\.info
 1795924702	Dan Getz	pixelify\.me
 1795937146	VLAZ	saveshelf
+1795942358	VLAZ	daveshotchickensmenu\.us
