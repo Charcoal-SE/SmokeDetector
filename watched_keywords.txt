@@ -84404,3 +84404,4 @@
 1795937146	VLAZ	saveshelf
 1795942358	VLAZ	daveshotchickensmenu\.us
 1795942426	VLAZ	garuda[\W_]*+technologies(?!\.co\.in(?<=garudatechnologies\.co\.in))
+1795942434	VLAZ	garudatechnologies\.co\.in
