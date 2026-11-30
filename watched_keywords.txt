@@ -84421,3 +84421,4 @@
 1796038954	VLAZ	kennerlockandkey\.com
 1796039031	VLAZ	bigdomainhost\.in
 1796039905	VLAZ	snehamathil\.in
+1796039913	VLAZ	slab[\W_]*+mathil
