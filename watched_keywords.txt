@@ -84411,3 +84411,4 @@
 1796022893	VLAZ	ideptyltd\.com
 1796022908	VLAZ	xeghephanoithanhhoa\.com
 1796022970	VLAZ	clippingpartnerindia\.com
+1796022994	VLAZ	clipping[\W_]*+partner[\W_]*+india(?!\.com(?<=clippingpartnerindia\.com))
