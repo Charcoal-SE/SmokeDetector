@@ -84412,3 +84412,4 @@
 1796022908	VLAZ	xeghephanoithanhhoa\.com
 1796022970	VLAZ	clippingpartnerindia\.com
 1796022994	VLAZ	clipping[\W_]*+partner[\W_]*+india(?!\.com(?<=clippingpartnerindia\.com))
+1796023548	VLAZ	Saarthi[\W_]*+Ambulance(?:[\W_]*+Service)
