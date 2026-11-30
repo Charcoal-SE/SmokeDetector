@@ -84415,3 +84415,4 @@
 1796023548	VLAZ	Saarthi[\W_]*+Ambulance(?:[\W_]*+Service)
 1796023918	VLAZ	tallydeveloper\.com
 1796023926	VLAZ	tallydeveloper(?!\.com)
+1796038408	Jeff Schaller	stillyoung\.pk
