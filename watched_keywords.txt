@@ -84424,3 +84424,4 @@
 1796039913	VLAZ	slab[\W_]*+mathil
 1796039920	VLAZ	snee?ha[\W_]*+mathil(?!\.in(?<=snehamathil\.in))
 1796052527	Dan Getz	lopinmagazine\.com
+1796065452	Dan Getz	toolardo\.com
