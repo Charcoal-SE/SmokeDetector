@@ -84419,3 +84419,4 @@
 1796038422	Jeff Schaller	aiasset-management\.com
 1796038476	Jeff Schaller	nevastech\.com
 1796038954	VLAZ	kennerlockandkey\.com
+1796039031	VLAZ	bigdomainhost\.in
