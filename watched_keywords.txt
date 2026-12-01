@@ -84425,3 +84425,4 @@
 1796052527	Dan Getz	lopinmagazine\.com
 1796065452	Dan Getz	toolardo\.com
 1796100354	Dan Getz	pwfauth\.com
+1796100405	Dan Getz	pwf[\W_]*+auth(?!\.com(?<=pwfauth\.com))
