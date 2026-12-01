@@ -84428,3 +84428,4 @@
 1796100405	Dan Getz	pwf[\W_]*+auth(?!\.com(?<=pwfauth\.com))
 1796121968	Dan Getz	toeic\.ai
 1796122031	Dan Getz	aioverview\.co\.in
+1796123000	Dan Getz	biochemoinfo\.com
