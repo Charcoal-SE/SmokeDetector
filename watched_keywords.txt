@@ -84437,3 +84437,4 @@
 1796200294	VLAZ	activetaxcalculator\.com
 1796207619	Dan Getz	comsats\.edu\.pk
 1796207849	Dan Getz	comsats[\W_]*+university
+1796207941	Dan Getz	aviclimar
