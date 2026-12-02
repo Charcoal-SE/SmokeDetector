@@ -84436,3 +84436,4 @@
 1796191777	VLAZ	spacebarcounter\.live
 1796200294	VLAZ	activetaxcalculator\.com
 1796207619	Dan Getz	comsats\.edu\.pk
+1796207849	Dan Getz	comsats[\W_]*+university
