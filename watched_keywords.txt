@@ -84446,3 +84446,4 @@
 1796214365	VLAZ	sdc watch- svgmaker(?!\.io)(?!\.com)(?# .com is FP)
 1796215287	Dan Getz	crackerbarrelfrontporch\.space
 1796228166	Jeff Schaller	inventfx\.com
+1796247064	Dan Getz	analogarcade\.net
