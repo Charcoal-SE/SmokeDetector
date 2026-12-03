@@ -84453,3 +84453,4 @@
 1796290077	VLAZ	concretecostcalculator\.org
 1796298470	VLAZ	shekharnatarajan\.com
 1796298479	VLAZ	shekhar[\W_]*+natarajan(?!\.com(?<=shekharnatarajan\.com))
+1796300401	VLAZ	ktriqcarairfreshener\.com
