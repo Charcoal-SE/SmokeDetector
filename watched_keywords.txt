@@ -84450,3 +84450,4 @@
 1796282539	VLAZ	fundedhr\.com
 1796282637	VLAZ	technoinn\.net
 1796282645	VLAZ	techno[\W_]*+inn(?!\.net(?<=technoinn\.net))
+1796290077	VLAZ	concretecostcalculator\.org
