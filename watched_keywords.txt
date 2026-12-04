@@ -84466,3 +84466,4 @@
 1796383265	VLAZ	chemsroot(?!\.com)(?:[\W_]*+pharmaceutical)?
 1796383377	VLAZ	certilize\.com
 1796388985	Dan Getz	viewinstastories\.com
+1796390231	Dan Getz	gtavichapter\.com
