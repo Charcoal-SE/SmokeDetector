@@ -84458,3 +84458,4 @@
 1796356998	Jeff Schaller	dollardoctrine\.com
 1796368880	VLAZ	aslamkv\.com
 1796374124	VLAZ	lucidcorelabs\.net
+1796374132	VLAZ	lucid[\W_]*+core[\W_]*+labs(?!\.net(?<=lucidcorelabs\.net))
