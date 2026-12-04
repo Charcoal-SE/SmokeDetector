@@ -84460,3 +84460,4 @@
 1796374124	VLAZ	lucidcorelabs\.net
 1796374132	VLAZ	lucid[\W_]*+core[\W_]*+labs(?!\.net(?<=lucidcorelabs\.net))
 1796376986	Mithical	astromukeshchoubey\.com
+1796382190	VLAZ	Munera[\W_]*+Traders
