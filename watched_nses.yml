@@ -4545,7 +4545,8 @@ items:
   ns: hostcloudstore.com.
 - ns: controlmyvps.com.au.
 - ns: wyservers.com.
-- comment: no longer resolves 2022-03-08; enabled again 2024-10-18
+- comment: no longer resolves 2022-03-08; enabled again 2024-10-18; NXDOMAIN prior to 2026-12-05
+  disable: true
   ns: w3gb.com.
 - ns: ekkum.com.
 - comment: no longer resolves 2021-04-10
@@ -5245,7 +5246,9 @@ items:
   - rs41a.registrar-servers.com.
   - rs41b.registrar-servers.com.
 - ns: siriwebsolutions.com.
-- ns: lifeingermany.ir.
+- comment: NXDOMAIN prior to 2026-12-05
+  disable: true
+  ns: lifeingermany.ir.
 - ns: kit.co.
 - ns: livedns.co.uk.
 - ns: managed-vps.net.
@@ -5708,7 +5711,9 @@ items:
 - ns: adsnoty.com.
 - ns: ihostman.com.
 - ns: webnames.ca.
-- ns: healthcareshopy.com.
+- comment: NXDOMAIN prior to 2026-12-05
+  disable: true
+  ns: healthcareshopy.com.
 - ns: srtechnofab.com.
 - ns: ebndns.com.
 - comment: NXDOMAIN 2024-02-29; enabled again 2024-10-18; NXDOMAIN again 2026-03-15
