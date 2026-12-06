@@ -84480,3 +84480,4 @@
 1796580044	Dan Getz	1500\d{3}\b(?<![^(\s]1500\d{3})(?<!1500000)(?#legit Indonesian short numbers usually mentioned by spammers)
 1796582024	Jeff Schaller	tradeschecker\.com
 1796584318	Dan Getz	calctypes\.com
+1796587985	Dan Getz	datatobiz
