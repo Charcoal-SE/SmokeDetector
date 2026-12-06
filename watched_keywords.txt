@@ -84106,7 +84106,6 @@
 1793524125	VLAZ	(?-i:^Brent\s*Lakin$)
 1793526019	VLAZ	ctrlshift\.com\.tr
 1793538216	Dan Getz	yantramedia\.co\.in
-1793545594	Dan Getz	(?-i:^user518412$)(?#temporary)
 1793556435	VLAZ	freeasphaltcalculators\.com
 1793596134	VLAZ	dmfirst\.link
 1793596292	VLAZ	lauritz[\W_]*+knudsen(?:[\W_]*+smartshop)?
