@@ -84478,3 +84478,4 @@
 1796572152	Dan Getz	gravy420(?#telegram)
 1796579416	Dan Getz	thecoloringgenie\.com
 1796580044	Dan Getz	1500\d{3}\b(?<![^(\s]1500\d{3})(?<!1500000)(?#legit Indonesian short numbers usually mentioned by spammers)
+1796582024	Jeff Schaller	tradeschecker\.com
