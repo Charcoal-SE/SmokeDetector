@@ -84491,3 +84491,4 @@
 1796649440	Dan Getz	internetdata\.io
 1796649456	Dan Getz	vpndetection\.io
 1796655536	Dan Getz	codeofschool\.com
+1796655623	Dan Getz	takwasebai\.com
