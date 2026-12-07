@@ -84489,3 +84489,4 @@
 1796643316	VLAZ	wiredoptics\.io
 1796645260	Dan Getz	valintry360\.com
 1796649440	Dan Getz	internetdata\.io
+1796649456	Dan Getz	vpndetection\.io
