@@ -84485,3 +84485,4 @@
 1796621685	VLAZ	mucinmanhtai\.com
 1796626456	VLAZ	onlinewebtools\.net
 1796626560	VLAZ	CarryCo
+1796635679	VLAZ	tektronix\.sa
