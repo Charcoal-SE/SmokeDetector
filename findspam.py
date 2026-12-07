@@ -343,7 +343,7 @@ WHITELISTED_NS_HOSTNAMES = [
 
 
 if GlobalVars.perspective_key:
-    PERSPECTIVE = "https://commentanalyzer.googleapis.com/v1alpha1/comments:analyze?key=" + GlobalVars.perspective_key
+    PERSPECTIVE = GlobalVars.perspective_url + "?key=" + GlobalVars.perspective_key
     PERSPECTIVE_THRESHOLD = 0.85  # conservative
 
 # Flee before the ugly URL validator regex!

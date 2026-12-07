@@ -21,6 +21,8 @@ location=location_here
 
 # Perspective API key
 # perspective_key=some_key
+# Optional: full URL of the comments:analyze endpoint, without the ?key= part (default shown)
+# perspective_url=https://commentanalyzer.googleapis.com/v1alpha1/comments:analyze
 
 # Manually add blacklist privileged users (primarily for testing):
 # se_blacklisters=<comma separated list of user IDs on chat.stackexchange>
