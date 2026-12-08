@@ -84496,3 +84496,4 @@
 1796663624	VLAZ	buykonacoffeeonline\.com
 1796705432	Dan Getz	networkthreatdetection\.com
 1796707467	VLAZ	pickprism\.com
+1796710529	Dan Getz	geo-server-data-downloader\.com
