@@ -84516,3 +84516,4 @@
 1796740841	Jeff Schaller	crabguide\.com
 1796754487	VLAZ	(?-i:^Styli Se$)
 1796755009	VLAZ	zakatsuite\.com
+1796755020	VLAZ	zakatsuite(?!\.com)
