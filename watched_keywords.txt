@@ -84505,3 +84505,4 @@
 1796715698	VLAZ	srms\.ac\.in
 1796720991	VLAZ	evermoretribute\.com
 1796724408	VLAZ	(?-i:^jp-diegidio$)
+1796729677	Jeff Schaller	tulsipujandiwas\.org
