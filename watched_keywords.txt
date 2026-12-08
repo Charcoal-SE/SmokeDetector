@@ -84495,3 +84495,4 @@
 1796660679	Dan Getz	munea\.ucoz\.net
 1796663624	VLAZ	buykonacoffeeonline\.com
 1796705432	Dan Getz	networkthreatdetection\.com
+1796707467	VLAZ	pickprism\.com
