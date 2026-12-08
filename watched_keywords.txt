@@ -84514,3 +84514,4 @@
 1796737105	Jeff Schaller	tcping\.com
 1796738247	VLAZ	reviewkarts\.com
 1796740841	Jeff Schaller	crabguide\.com
+1796754487	VLAZ	(?-i:^Styli Se$)
