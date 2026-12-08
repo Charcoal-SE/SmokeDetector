@@ -385,7 +385,6 @@
 1500354018	tripleee	photoeditor360\.com
 1500364935	tripleee	vrhuntertech\.com
 1500368329	tripleee	serapelle
-1500372001	Mithrandir	tutorialpedia
 1500375671	tripleee	coder22\.com
 1500380532	tripleee	neuroboostiq164
 1500388725	Mithrandir	telectronics\.pk
