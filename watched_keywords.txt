@@ -84497,3 +84497,4 @@
 1796705432	Dan Getz	networkthreatdetection\.com
 1796707467	VLAZ	pickprism\.com
 1796710529	Dan Getz	geo-server-data-downloader\.com
+1796710792	VLAZ	cautiousreadings\.ca
