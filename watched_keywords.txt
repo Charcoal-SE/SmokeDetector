@@ -84512,3 +84512,4 @@
 1796736722	Jeff Schaller	thefaceshapedetector\.net
 1796736748	Jeff Schaller	billscheck\.pk
 1796737105	Jeff Schaller	tcping\.com
+1796738247	VLAZ	reviewkarts\.com
