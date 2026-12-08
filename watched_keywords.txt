@@ -84498,3 +84498,4 @@
 1796707467	VLAZ	pickprism\.com
 1796710529	Dan Getz	geo-server-data-downloader\.com
 1796710792	VLAZ	cautiousreadings\.ca
+1796711253	Dan Getz	statuscheckonline\.co\.za
