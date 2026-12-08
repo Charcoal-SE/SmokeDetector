@@ -84500,3 +84500,4 @@
 1796710792	VLAZ	cautiousreadings\.ca
 1796711253	Dan Getz	statuscheckonline\.co\.za
 1796715379	VLAZ	alphioz
+1796715430	VLAZ	apptechies
