@@ -84528,3 +84528,4 @@
 1796821737	Dan Getz	businessdigestdaily\.com
 1796826019	VLAZ	idfitkit\.com
 1796826111	VLAZ	coolroommasters\.com\.au
+1796826120	VLAZ	cool[\W_]*+room[\W_]*+masters?(?!\.com\.au(?<=coolroommasters\.com\.au))
