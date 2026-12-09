@@ -84536,3 +84536,4 @@
 1796840812	Dan Getz	moxiwebsitedesign\.com
 1796840843	Dan Getz	moxi[\W_]*+web(?:site)?
 1796840933	Dan Getz	strongpasswordgenerator\.org
+1796840946	Dan Getz	scravio\.com
