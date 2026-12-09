@@ -84530,3 +84530,4 @@
 1796826111	VLAZ	coolroommasters\.com\.au
 1796826120	VLAZ	cool[\W_]*+room[\W_]*+masters?(?!\.com\.au(?<=coolroommasters\.com\.au))
 1796828306	Dan Getz	alphagrowth(?!\.io)
+1796830052	VLAZ	wingdingstranslatorr\.com
