@@ -84519,3 +84519,4 @@
 1796755020	VLAZ	zakatsuite(?!\.com)
 1796758246	Dan Getz	plumberinmacon\.com
 1796764095	Dan Getz	cctv24\.id
+1796817449	Jeff Schaller	magazinereader\.co\.uk
