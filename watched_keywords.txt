@@ -84541,3 +84541,4 @@
 1796875326	Dan Getz	bibledefinitions\.com
 1796878237	VLAZ	arbeitszeittrechner\.de
 1796878362	VLAZ	kelbort\.com
+1796878369	VLAZ	kelbort(?!\.com)
