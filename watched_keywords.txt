@@ -84537,3 +84537,4 @@
 1796840843	Dan Getz	moxi[\W_]*+web(?:site)?
 1796840933	Dan Getz	strongpasswordgenerator\.org
 1796840946	Dan Getz	scravio\.com
+1796867272	Dan Getz	(?-i:iLands)(?!\.ai)
