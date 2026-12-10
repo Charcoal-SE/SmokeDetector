@@ -84538,3 +84538,4 @@
 1796840933	Dan Getz	strongpasswordgenerator\.org
 1796840946	Dan Getz	scravio\.com
 1796867272	Dan Getz	(?-i:iLands)(?!\.ai)
+1796875326	Dan Getz	bibledefinitions\.com
