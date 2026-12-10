@@ -84542,3 +84542,4 @@
 1796878237	VLAZ	arbeitszeittrechner\.de
 1796878362	VLAZ	kelbort\.com
 1796878369	VLAZ	kelbort(?!\.com)
+1796882865	VLAZ	navasoftware\.com
