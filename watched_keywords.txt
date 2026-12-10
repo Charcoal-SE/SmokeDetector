@@ -84547,3 +84547,4 @@
 1796892190	VLAZ	dallaswaterdamagerestorationtx\.com
 1796892242	VLAZ	pub\.dev/packages/office_viewer
 1796903059	Jeff Schaller	prdistributionpanel(?:@gmail\.com)?
+1796903093	Jeff Schaller	alaizaltechnicalservices\.com
