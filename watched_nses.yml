@@ -5642,7 +5642,9 @@ items:
 - ns: hostinguk.net.
 - ns: 34sp.com.
 - ns: sureserver.com.
-- ns: arvancdn.net.
+- comment: NXDOMAIN 2026-12-07
+  disable: true
+  ns: arvancdn.net.
 - comment: 1/35 over 3 months; not valuable
   disable: true
   ns: transip.nl.
