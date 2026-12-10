@@ -84558,3 +84558,4 @@
 1796915800	VLAZ	optimal-osuszanie\.pl
 1796915898	VLAZ	(?-i:\+wrkGgLSlj5A4N2Fk)(?#t.me)
 1796918794	Jeff Schaller	ediliziaservice\.it
+1796927523	Jeff Schaller	beingoptimist\.in
