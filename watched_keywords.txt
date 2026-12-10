@@ -84556,3 +84556,4 @@
 1796911014	VLAZ	my5tvactivate\.cc
 1796911023	VLAZ	my5[\W_]*+tv[\W_]*+activate(?!\.cc(?<=my5tvactivate\.cc))
 1796915800	VLAZ	optimal-osuszanie\.pl
+1796915898	VLAZ	(?-i:\+wrkGgLSlj5A4N2Fk)(?#t.me)
