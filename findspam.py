@@ -343,7 +343,7 @@ WHITELISTED_NS_HOSTNAMES = [
 
 
 if GlobalVars.perspective_key:
-    PERSPECTIVE = GlobalVars.perspective_url + "?key=" + GlobalVars.perspective_key
+    PERSPECTIVE = GlobalVars.perspective_url
     PERSPECTIVE_THRESHOLD = 0.85  # conservative
 
 # Flee before the ugly URL validator regex!
@@ -1893,7 +1893,9 @@ def toxic_check(post):
         return False, False, False, ""
 
     try:
-        response = requests.post(PERSPECTIVE, timeout=GlobalVars.default_requests_timeout, json={
+        # The key goes in as a query parameter, so an endpoint URL that already has a query string keeps it.
+        response = requests.post(PERSPECTIVE, params={"key": GlobalVars.perspective_key},
+                                 timeout=GlobalVars.default_requests_timeout, json={
             "comment": {
                 "text": s
             },

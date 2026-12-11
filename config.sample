@@ -21,7 +21,7 @@ location=location_here
 
 # Perspective API key
 # perspective_key=some_key
-# Optional: full URL of the comments:analyze endpoint, without the ?key= part (default shown)
+# Optional: full URL of the comments:analyze endpoint (default shown). The key is added as a query parameter.
 # perspective_url=https://commentanalyzer.googleapis.com/v1alpha1/comments:analyze
 
 # Manually add blacklist privileged users (primarily for testing):
