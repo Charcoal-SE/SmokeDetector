@@ -84565,3 +84565,4 @@
 1796989158	VLAZ	theluxurycastles\.com
 1796993144	Dan Getz	codestore[\W_]*+technologies
 1796994508	Dan Getz	dsimarketingservices\.com
+1796995424	Dan Getz	centuryply\.com
