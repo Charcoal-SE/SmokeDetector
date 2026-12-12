@@ -84571,3 +84571,4 @@
 1797035894	Dan Getz	allcorrectgames\.com
 1797076839	Jeff Schaller	vandevreken\.be
 1797078051	Jeff Schaller	rankseoly\.com
+1797079845	Dan Getz	prismql
