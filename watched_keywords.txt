@@ -84585,3 +84585,4 @@
 1797251224	Jeff Schaller	ti84online\.io
 1797251295	Jeff Schaller	agecutoffs\.com
 1797251867	Dan Getz	All[\W_]*+Cloud[\W_]*+Hub
+1797255862	Jeff Schaller	tcsdigitalsolutions\.com
