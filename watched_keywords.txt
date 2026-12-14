@@ -84581,3 +84581,4 @@
 1797245873	Dan Getz	globalrecruitexperts\.com
 1797246139	Dan Getz	fatahmelakat(?:@gmail\.com)?
 1797250996	Jeff Schaller	vapdazzle\.ae
+1797251090	Jeff Schaller	freeaigenerator\.ai
