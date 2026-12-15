@@ -84590,3 +84590,4 @@
 1797265144	Dan Getz	tapbase(?!\.io)
 1797271947	Jeff Schaller	getedulead\.com
 1797274234	Jeff Schaller	plumberingreenvilletx\.com
+1797326428	VLAZ	wppulso\.com
