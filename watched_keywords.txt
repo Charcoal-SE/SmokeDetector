@@ -84596,3 +84596,4 @@
 1797335277	VLAZ	yamamoto960416
 1797335774	Dan Getz	charlesosoba02(?:@gmail\.com)?
 1797350265	Dan Getz	camframe\.web\.app
+1797350296	Dan Getz	com\.cypcap
