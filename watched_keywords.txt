@@ -84614,3 +84614,4 @@
 1797433747	VLAZ	AfroEdge[\W_]*+AI(?:[\W_]*+Studio)?
 1797445784	Jeff Schaller	bolsterbiz\.com
 1797452212	Jeff Schaller	alphaglobalpackaging\.com
+1797464677	Dan Getz	driftstack\.io
