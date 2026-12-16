@@ -84603,3 +84603,4 @@
 1797414407	VLAZ	avexai\.io
 1797415659	VLAZ	mailproplus\.com
 1797417598	VLAZ	theoni\.in
+1797417919	VLAZ	cssoftwaresolutions\.tech
