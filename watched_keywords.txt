@@ -84609,3 +84609,4 @@
 1797418647	VLAZ	antique[\W_]*+watch[\W_]*+buyers(?!\.com(?<=antiquewatchbuyers\.com))
 1797420008	VLAZ	zerocentplus\.framer\.website
 1797421686	Dan Getz	hayailearn\.com
+1797422048	Vickel	fitfuturegroup\.com
