@@ -84611,3 +84611,4 @@
 1797421686	Dan Getz	hayailearn\.com
 1797422048	Vickel	fitfuturegroup\.com
 1797424791	Jeff Schaller	SpotnEats
+1797433747	VLAZ	AfroEdge[\W_]*+AI(?:[\W_]*+Studio)?
