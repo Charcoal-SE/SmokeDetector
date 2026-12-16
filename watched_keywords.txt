@@ -84606,3 +84606,4 @@
 1797417919	VLAZ	cssoftwaresolutions\.tech
 1797418095	VLAZ	securityblogs\.com\.au
 1797418639	VLAZ	antiquewatchbuyers\.com
+1797418647	VLAZ	antique[\W_]*+watch[\W_]*+buyers(?!\.com(?<=antiquewatchbuyers\.com))
