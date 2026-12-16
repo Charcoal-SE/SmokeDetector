@@ -84602,3 +84602,4 @@
 1797395376	Dan Getz	global[\W_]*+skills[\W_]*+meet
 1797414407	VLAZ	avexai\.io
 1797415659	VLAZ	mailproplus\.com
+1797417598	VLAZ	theoni\.in
