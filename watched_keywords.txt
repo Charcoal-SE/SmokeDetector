@@ -84615,3 +84615,4 @@
 1797445784	Jeff Schaller	bolsterbiz\.com
 1797452212	Jeff Schaller	alphaglobalpackaging\.com
 1797464677	Dan Getz	driftstack\.io
+1797490748	Dan Getz	fit-cv\.io
