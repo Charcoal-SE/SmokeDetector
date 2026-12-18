@@ -84633,3 +84633,4 @@
 1797595948	Jeff Schaller	myytsave\.com
 1797598106	Jeff Schaller	psycsec\.com
 1797598471	Dan Getz	rummy88\w*+
+1797603397	Jeff Schaller	viterotiles\.com
