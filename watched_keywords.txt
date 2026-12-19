@@ -84646,3 +84646,4 @@
 1797720428	Vickel	aintfoundationcic\.co\.uk
 1797720991	Dan Getz	(?-i:^pixora$)
 1797721014	Dan Getz	unicodekruti\.com
+1797721043	Dan Getz	mdhealthcenter\.com\.pk
