@@ -84660,3 +84660,4 @@
 1797965494	Dan Getz	ultimate[\W_]*+shop
 1797965501	Dan Getz	ultshop
 1797971299	Vickel	homefixdaily\.org
+1797981876	Dan Getz	macoupon\.com
