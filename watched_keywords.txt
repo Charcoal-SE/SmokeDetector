@@ -84658,3 +84658,4 @@
 1797903631	Dan Getz	job-free-wazifa\.blogspot
 1797961460	Jeff Schaller	eurotravelplans\.com
 1797965494	Dan Getz	ultimate[\W_]*+shop
+1797965501	Dan Getz	ultshop
