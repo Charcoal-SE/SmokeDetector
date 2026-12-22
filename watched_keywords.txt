@@ -84657,3 +84657,4 @@
 1797881060	Dan Getz	driving[\W_]*+international[\W_]*+association
 1797882730	Jeff Schaller	abundanceaffiliatehub\.wordpress\.com
 1797903631	Dan Getz	job-free-wazifa\.blogspot
+1797961460	Jeff Schaller	eurotravelplans\.com
