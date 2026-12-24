@@ -84678,3 +84678,4 @@
 1798127903	Dan Getz	1rmcalculator\.pro
 1798129525	Dan Getz	HELF\.poison(?:@gmail\.com)?
 1798129557	Dan Getz	HELFpoiso\.n(?:@gmail\.com)?
+1798136829	Glorfindel	snsccs
