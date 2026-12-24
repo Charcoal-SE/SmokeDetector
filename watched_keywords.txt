@@ -84670,3 +84670,4 @@
 1798050573	Dan Getz	myjournal62\.blogspot
 1798095505	Dan Getz	Pass4Success
 1798095723	Dan Getz	CertifyCerts
+1798097700	Dan Getz	boodooframework\.com
