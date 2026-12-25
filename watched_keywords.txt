@@ -84682,3 +84682,4 @@
 1798159504	Dan Getz	orgbudavid(?:@gmail\.com)?
 1798160381	Dan Getz	treamz\.me
 1798160417	Dan Getz	svg_animate
+1798171634	Jeff Schaller	cybersecuritytrain\.com
