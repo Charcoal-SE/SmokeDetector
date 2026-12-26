@@ -84683,3 +84683,4 @@
 1798160381	Dan Getz	treamz\.me
 1798160417	Dan Getz	svg_animate
 1798171634	Jeff Schaller	cybersecuritytrain\.com
+1798297950	Jeff Schaller	physics-fundamentals\.org
