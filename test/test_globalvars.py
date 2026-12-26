@@ -26,3 +26,8 @@ def test_globalvars():
     assert len(GlobalVars.ignored_posts) == 0
     assert len(GlobalVars.blacklisted_users) == 0
     assert len(GlobalVars.whitelisted_users) == 0
+
+
+def test_perspective_url_default():
+    # Without a perspective_url key in config, the long-standing endpoint is used.
+    assert GlobalVars.perspective_url == "https://commentanalyzer.googleapis.com/v1alpha1/comments:analyze"

@@ -433,6 +433,8 @@ class GlobalVars:
     github_access_token = config.get("github_access_token")
 
     perspective_key = config.get("perspective_key")
+    # Full URL of the comments:analyze endpoint; the default is the long-standing Perspective API URL
+    perspective_url = config.get("perspective_url", "https://commentanalyzer.googleapis.com/v1alpha1/comments:analyze")
 
     flovis_host = config.get("flovis_host")
     flovis = None
