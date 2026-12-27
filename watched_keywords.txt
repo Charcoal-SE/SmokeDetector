@@ -84688,3 +84688,4 @@
 1798375946	Vickel	calcproportion\.com
 1798376288	Vickel	blacksrockmenu\.com
 1798378417	Jeff Schaller	crummy\.com
+1798400853	Dan Getz	digistrax\.in
