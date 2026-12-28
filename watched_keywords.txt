@@ -84697,3 +84697,4 @@
 1798462937	Dan Getz	ellenbusch\.com
 1798472651	Dan Getz	surefy\.ai
 1798472791	Dan Getz	csweeklydrop\.com
+1798483410	Dan Getz	fontgeneratorronline\.com
