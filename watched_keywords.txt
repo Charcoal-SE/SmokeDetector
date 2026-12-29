@@ -84713,3 +84713,4 @@
 1798548524	Dan Getz	apps\.shopify\.com/easy-subscription
 1798548535	Dan Getz	denverlocalseoservice\.com
 1798552372	Dan Getz	craft[\W_]*+storely
+1798558077	Dan Getz	kona[\W_]*+coffee[\W_]*+cafe
