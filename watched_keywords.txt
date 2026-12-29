@@ -84711,3 +84711,4 @@
 1798547841	Dan Getz	hackmywebsite\.io
 1798548491	Dan Getz	easysubscription\.io
 1798548524	Dan Getz	apps\.shopify\.com/easy-subscription
+1798548535	Dan Getz	denverlocalseoservice\.com
