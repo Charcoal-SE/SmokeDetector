@@ -84701,3 +84701,4 @@
 1798484404	Dan Getz	getrealtorclients\.pro
 1798484437	Dan Getz	amaonlineservices\.com
 1798525287	Dan Getz	frankincenseoil\.in
+1798526650	Dan Getz	paint3ds\.com
