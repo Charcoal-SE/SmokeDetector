@@ -84716,3 +84716,4 @@
 1798558077	Dan Getz	kona[\W_]*+coffee[\W_]*+cafe
 1798568125	Dan Getz	suitiptv\.com
 1798569239	Dan Getz	belovpet\.com
+1798594229	Dan Getz	liferoutesgroup\.com
