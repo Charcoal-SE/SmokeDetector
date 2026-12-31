@@ -13,6 +13,7 @@ def rebuild_str(s: str) -> str:
 
 
 get_user_from_url_regex = regex.compile(r"(?:https?:)?//([\w.]+)/u(?:sers)?/(\d+)(/(?:.+/?)?)?")
+vanity_user_url_regex = regex.compile(r"(?:https?:)?//([\w.]+)/u(?:sers)?/([^/\s?#]+)(?:/.*)?$")
 
 
 # noinspection PyBroadException
@@ -200,6 +201,12 @@ def get_user_from_list_command(cmd: str) -> tuple[int, str]:  # for example, !!/
         uid_site = get_user_from_url(cmd_parts[0])
         if uid_site is not None:
             uid, site = uid_site
+        elif vanity_user_url_regex.search(cmd_parts[0]) is not None:
+            return (
+                -2,
+                "Vanity profile URLs are not supported. Use the numeric user ID URL "
+                "(find it via the profile's Activity or Network Profile link) or `userid sitename`.",
+            )
     elif len(cmd_parts) == 2:
         uid = cmd_parts[0]
         site = cmd_parts[1]
