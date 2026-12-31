@@ -84728,3 +84728,4 @@
 1798728064	Dan Getz	levenshtein\.net
 1798729918	Dan Getz	exorbyte\.ai
 1798729926	Dan Getz	exorbyte\.com
+1798745120	Dan Getz	bottleneckcallculator\.com
