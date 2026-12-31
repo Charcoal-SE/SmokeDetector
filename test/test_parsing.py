@@ -33,6 +33,16 @@ with open("test/data_test_parsing.txt", "r", encoding="utf-8") as f:
     ('https://stackoverflow.com/users/0/test', get_user_from_list_command, ('0', 'stackoverflow.com')),
     ('https://codegolf.stackexchange.com/users/9275/programfox', get_user_from_list_command, ('9275', 'codegolf.stackexchange.com')),
     ('https://mathoverflow.net/users/66/ben-webster', get_user_from_list_command, ('66', 'mathoverflow.net')),
+    ('https://stackoverflow.com/users/smokedetector', get_user_from_list_command, (
+        -2,
+        "Vanity profile URLs are not supported. Use the numeric user ID URL "
+        "(find it via the profile's Activity or Network Profile link) or `userid sitename`.",
+    )),
+    ('https://meta.stackexchange.com/u/community-bot/', get_user_from_list_command, (
+        -2,
+        "Vanity profile URLs are not supported. Use the numeric user ID URL "
+        "(find it via the profile's Activity or Network Profile link) or `userid sitename`.",
+    )),
     ('1234 stackoverflow.com', get_user_from_list_command, ('1234', 'stackoverflow.com')),
     ('4321 communitybuilding.stackexchange.com', get_user_from_list_command, ('4321', 'communitybuilding.stackexchange.com')),
     ('1 stackoverflow', get_user_from_list_command, ('1', 'stackoverflow.com')),
